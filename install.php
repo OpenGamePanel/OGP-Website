@@ -181,7 +181,7 @@ function install() {
         $failed = false;
         echo "<table class='install'>\n";
 
-        // config.inc.php is checked seperately because we need to check first if the file
+        // config.inc.php is checked separately because we need to check first if the file
         // exists or not.
         $value = 'includes/config.inc.php';
 
