@@ -567,7 +567,7 @@ function exec_ogp_module()
 					}
 				}
 
-				// If $cpus is an array, seperate all the values with a comma. Otherwise, just pass $cpus to the query - which, as above, will be NA.
+				// If $cpus is an array, separate all the values with a comma. Otherwise, just pass $cpus to the query - which, as above, will be NA.
 				$cpus = is_array($cpus) ? implode(',', $cpus) : $cpus;
 
 			} else {
