@@ -119,7 +119,7 @@ function get_start_cmd($remote,$server_xml,$home_info,$mod_id,$ip,$port,$db)
 		{
 			foreach ( $server_xml->cli_params->cli_param as $cli )
 			{
-				// If s is found the param is seperated with space
+				// If s is found the param is separated with space
 				$add_space = preg_match( "/s/", $cli['options'] ) > 0 ? " " : "";
 				$cli_value = $cli_param_data[(string) $cli['id'] ];
 				// If q is found we add quotes around the value.
@@ -136,7 +136,7 @@ function get_start_cmd($remote,$server_xml,$home_info,$mod_id,$ip,$port,$db)
 		{
 			foreach ( $server_xml->reserve_ports->port as $reserve_port )
 			{
-				// If s is found the param is seperated with space
+				// If s is found the param is separated with space
 				$add_space = preg_match( "/s/", $reserve_port['options'] ) > 0 ? " " : "";
 				$cli_value = $reserve_port['type'] == "add" ? $port + (string) $reserve_port:
 															  $port - (string) $reserve_port;

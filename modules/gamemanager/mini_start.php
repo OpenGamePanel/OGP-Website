@@ -142,7 +142,7 @@ if( !isset( $_POST['start_server'] ) )
 			preg_replace("/mod/",$server_home['mod_key'],$server_xml->map_list);
 		$read_status = $remote->remote_readfile($mapfile,$map_array);
 
-		// If file was found and read successfully then lets seperate the maps.
+		// If file was found and read successfully then lets separate the maps.
 		if ( $read_status == 1 )
 		{
 			$map_array = array_filter(preg_split("/\n/",$map_array));
@@ -411,7 +411,7 @@ elseif($server_home['home_id'] == $_POST['home_id'])
 		{
 			foreach ( $server_xml->cli_params->cli_param as $cli )
 			{
-				// If s is found the param is seperated with space
+				// If s is found the param is separated with space
 				$add_space = preg_match( "/s/", $cli['options'] ) > 0 ? " " : "";
 				$cli_value = $cli_param_data[(string) $cli['id'] ];
 				// If q is found we add quotes around the value.
@@ -428,7 +428,7 @@ elseif($server_home['home_id'] == $_POST['home_id'])
 		{
 			foreach ( $server_xml->reserve_ports->port as $reserve_port )
 			{
-				// If s is found the param is seperated with space
+				// If s is found the param is separated with space
 				$add_space = preg_match( "/s/", $reserve_port['options'] ) > 0 ? " " : "";
 				$cli_value = $reserve_port['type'] == "add" ? $server_home['port'] + (string) $reserve_port: 
 															  $server_home['port'] - (string) $reserve_port;

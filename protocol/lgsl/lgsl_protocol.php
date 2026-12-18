@@ -999,7 +999,7 @@ if (!function_exists('lgsl_version')) { // START OF DOUBLE LOAD PROTECTION
 				// CHECK IF KEY IS PLAYER DATA
 				if (preg_match("/(.*)_([0-9]+)$/", $key, $match))
 				{
-					// SEPERATE TEAM NAMES
+					// Separate TEAM NAMES
 					if ($match[1] == "teamname") { $server['t'][$match[2]]['name'] = $value; continue; }
 
 					// CONVERT TO LGSL STANDARD
@@ -1011,7 +1011,7 @@ if (!function_exists('lgsl_version')) { // START OF DOUBLE LOAD PROTECTION
 					$server['p'][$match[2]][$match[1]] = $value; continue;
 				}
 
-				// SEPERATE QUERYID
+				// Separate QUERYID
 				if ($key == "queryid") { $queryid = $value; continue; }
 
 				// SERVER SETTING
